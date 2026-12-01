@@ -1,0 +1,62 @@
+body
+{
+    background-image: url(images.jpg);
+    background-repeat: no-repeat;
+    background-size: 1950px;
+    background-color: black ; 
+}
+h1
+    {
+       color: whitesmoke;
+    }
+h2
+    {
+        color: whitesmoke;
+    }
+h3
+    {
+        color: whitesmoke;
+    }
+h5
+    {
+        color: whitesmoke;
+    }
+a
+    {
+        color: whitesmoke;
+    }
+.rodape
+    {
+        background-color: rgba(119, 64, 221, 0.295);
+         color: white;
+        padding: 20px;
+    }
+.cards
+{
+    width: 250px;
+    padding: 20px;
+    border: 2px solid;
+    background-color: rgba(115, 33, 153, 0.89);
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    margin: 15px;
+    
+}
+nav
+{
+    text-decoration: none;
+}
+.bordas
+ {
+    background-color: aliceblue;
+    border: solid rgb(8, 8, 8) ;
+    padding: 5px;
+    border-radius: 0px;
+    transition: 0.5s;
+}
+.cards:hover 
+{
+    border-radius: 25px;
+}
